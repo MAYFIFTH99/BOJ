@@ -5,3 +5,6 @@ out/
 
 # 로컬 실행용 러너 (IntelliJ 설정 전용)
 .boj-runner/
+
+# 로컬 연습/실행용 폴더
+Main/
